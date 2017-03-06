@@ -1,1 +1,1 @@
-Olio Ohjelmoinnin harjoitustyön Työnaikaseuranta ohjelma Klubitalolle wiki
+Olio Ohjelmoinnin harjoitustyön Työnaika- ja palkkaseuranta ohjelma Klubitalolle wiki
